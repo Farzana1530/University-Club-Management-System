@@ -1,0 +1,1 @@
+--SQL Queries for University Club Management System
