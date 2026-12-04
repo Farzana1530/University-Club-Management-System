@@ -1,2 +1,0 @@
---university club management system
---Database table creation script
